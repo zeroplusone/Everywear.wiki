@@ -15,7 +15,7 @@ Everywear將**天氣**、**穿著**、**社群**三種元素結合在一起。�
 
 
 ## anticipate result
-![](https://photos-5.dropbox.com/t/2/AACxUlQiaGodoqh4yZLMrg-JydLCOLGoi8Htk1tzsommBQ/12/381618887/jpeg/32x32/3/1463695200/0/2/everywear.jpg/ELXjroQDGKfTBSAHKAc/aXx6_TMnn5Nhs0fGUnq2kUObesbEuKeNpy1l3cv-hrA?size_mode=3&size=2048x1536)
+![](https://github.com/zeroplusone/Everywear/blob/wiki/images/UI.jpg?raw=true)
 
 * Tab1[相機]：使用者拍照分享穿著
 * Tab2[人群]：動態牆，瀏覽其他使用者分享的穿著
@@ -23,7 +23,7 @@ Everywear將**天氣**、**穿著**、**社群**三種元素結合在一起。�
 
 
 ## Design Diagram
-![](https://photos-3.dropbox.com/t/2/AAB8DmmcDmRBZeY0-VKbAogtUwgBKEIGukidk3inylJI-w/12/381618887/png/32x32/3/1463695200/0/2/Network%20Diagram.png/ELXjroQDGKjTBSAHKAc/REbCsqlSgz0JmMvda1V4Qs826CaX03fs5lZreE2-cTM?size_mode=3&size=2048x1536)
+![](https://github.com/zeroplusone/Everywear/blob/wiki/images/DesignDiagram.png?raw=true)
 
 
 ## 分工
